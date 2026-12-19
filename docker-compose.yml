@@ -1,0 +1,23 @@
+services:
+  db:
+    build: .
+    environment:
+      POSTGRES_DB: bikeflow
+      POSTGRES_USER: bikeflow
+      POSTGRES_PASSWORD: ${BIKEFLOW_PASSWORD:-bikeflow_local}
+      PGDATABASE: bikeflow
+      PGUSER: bikeflow
+      TZ: Europe/Moscow
+    ports:
+      - "127.0.0.1:${BIKEFLOW_PORT:-55432}:5432"
+    working_dir: /project
+    volumes:
+      - bikeflow_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U bikeflow -d bikeflow"]
+      interval: 3s
+      timeout: 3s
+      retries: 40
+      start_period: 60s
+volumes:
+  bikeflow_data:

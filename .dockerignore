@@ -1,0 +1,6 @@
+*
+!sql/
+!warehouse/
+!tests/
+!setup.sql
+!docker-init.sql

@@ -1,0 +1,204 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" fill="#FAFCFD" stroke="none"/>
+<text font-family="Arial, sans-serif" font-size="21" font-weight="700" x="22" y="32" fill="#122B43" text-anchor="start">BikeFlow   /   bike    •    Операционная модель</text>
+<text font-family="Arial, sans-serif" font-size="17" font-weight="400" x="875" y="31" fill="#466077" text-anchor="start">Связи N → 1 по внешним ключам</text>
+<rect x="20" y="65" width="246" height="160" fill="#FFFFFF" stroke="#CBDCE3"/>
+<rect x="20" y="65" width="246" height="40" fill="#122B43" stroke="none"/>
+<text font-family="Arial, sans-serif" font-size="20" font-weight="700" x="33" y="92" fill="#FFFFFF" text-anchor="start">subscriptions</text>
+<text font-family="Arial, sans-serif" font-size="13" font-weight="700" x="30" y="130" fill="#007B72" text-anchor="start">PK</text>
+<text font-family="Arial, sans-serif" font-size="17" font-weight="400" x="80" y="130" fill="#122B43" text-anchor="start">subscription_id</text>
+<rect x="21" y="137" width="244" height="27" fill="#F1F6F8" stroke="none"/>
+<text font-family="Arial, sans-serif" font-size="13" font-weight="700" x="30" y="157" fill="#007B72" text-anchor="start">FK</text>
+<text font-family="Arial, sans-serif" font-size="17" font-weight="400" x="80" y="157" fill="#122B43" text-anchor="start">user_id</text>
+<text font-family="Arial, sans-serif" font-size="13" font-weight="700" x="30" y="184" fill="#007B72" text-anchor="start"></text>
+<text font-family="Arial, sans-serif" font-size="17" font-weight="400" x="80" y="184" fill="#122B43" text-anchor="start">validity</text>
+<rect x="21" y="191" width="244" height="27" fill="#F1F6F8" stroke="none"/>
+<text font-family="Arial, sans-serif" font-size="13" font-weight="700" x="30" y="211" fill="#007B72" text-anchor="start"></text>
+<text font-family="Arial, sans-serif" font-size="17" font-weight="400" x="80" y="211" fill="#122B43" text-anchor="start">discount_pct</text>
+<rect x="320" y="65" width="246" height="160" fill="#FFFFFF" stroke="#CBDCE3"/>
+<rect x="320" y="65" width="246" height="40" fill="#122B43" stroke="none"/>
+<text font-family="Arial, sans-serif" font-size="20" font-weight="700" x="333" y="92" fill="#FFFFFF" text-anchor="start">users</text>
+<text font-family="Arial, sans-serif" font-size="13" font-weight="700" x="330" y="130" fill="#007B72" text-anchor="start">PK</text>
+<text font-family="Arial, sans-serif" font-size="17" font-weight="400" x="380" y="130" fill="#122B43" text-anchor="start">user_id</text>
+<rect x="321" y="137" width="244" height="27" fill="#F1F6F8" stroke="none"/>
+<text font-family="Arial, sans-serif" font-size="13" font-weight="700" x="330" y="157" fill="#007B72" text-anchor="start"></text>
+<text font-family="Arial, sans-serif" font-size="17" font-weight="400" x="380" y="157" fill="#122B43" text-anchor="start">full_name</text>
+<text font-family="Arial, sans-serif" font-size="13" font-weight="700" x="330" y="184" fill="#007B72" text-anchor="start">UQ</text>
+<text font-family="Arial, sans-serif" font-size="17" font-weight="400" x="380" y="184" fill="#122B43" text-anchor="start">email</text>
+<rect x="321" y="191" width="244" height="27" fill="#F1F6F8" stroke="none"/>
+<text font-family="Arial, sans-serif" font-size="13" font-weight="700" x="330" y="211" fill="#007B72" text-anchor="start"></text>
+<text font-family="Arial, sans-serif" font-size="17" font-weight="400" x="380" y="211" fill="#122B43" text-anchor="start">registered_on</text>
+<rect x="625" y="65" width="246" height="322" fill="#FFFFFF" stroke="#CBDCE3"/>
+<rect x="625" y="65" width="246" height="40" fill="#007B72" stroke="none"/>
+<text font-family="Arial, sans-serif" font-size="20" font-weight="700" x="638" y="92" fill="#FFFFFF" text-anchor="start">trips</text>
+<text font-family="Arial, sans-serif" font-size="13" font-weight="700" x="635" y="130" fill="#007B72" text-anchor="start">PK</text>
+<text font-family="Arial, sans-serif" font-size="17" font-weight="400" x="685" y="130" fill="#122B43" text-anchor="start">trip_id</text>
+<rect x="626" y="137" width="244" height="27" fill="#F1F6F8" stroke="none"/>
+<text font-family="Arial, sans-serif" font-size="13" font-weight="700" x="635" y="157" fill="#007B72" text-anchor="start">FK</text>
+<text font-family="Arial, sans-serif" font-size="17" font-weight="400" x="685" y="157" fill="#122B43" text-anchor="start">user_id</text>
+<text font-family="Arial, sans-serif" font-size="13" font-weight="700" x="635" y="184" fill="#007B72" text-anchor="start">FK</text>
+<text font-family="Arial, sans-serif" font-size="17" font-weight="400" x="685" y="184" fill="#122B43" text-anchor="start">bicycle_id</text>
+<rect x="626" y="191" width="244" height="27" fill="#F1F6F8" stroke="none"/>
+<text font-family="Arial, sans-serif" font-size="13" font-weight="700" x="635" y="211" fill="#007B72" text-anchor="start">FK</text>
+<text font-family="Arial, sans-serif" font-size="17" font-weight="400" x="685" y="211" fill="#122B43" text-anchor="start">tariff_id</text>
+<text font-family="Arial, sans-serif" font-size="13" font-weight="700" x="635" y="238" fill="#007B72" text-anchor="start">FK</text>
+<text font-family="Arial, sans-serif" font-size="17" font-weight="400" x="685" y="238" fill="#122B43" text-anchor="start">promo_code?</text>
+<rect x="626" y="245" width="244" height="27" fill="#F1F6F8" stroke="none"/>
+<text font-family="Arial, sans-serif" font-size="13" font-weight="700" x="635" y="265" fill="#007B72" text-anchor="start">FK</text>
+<text font-family="Arial, sans-serif" font-size="17" font-weight="400" x="685" y="265" fill="#122B43" text-anchor="start">start_station_id</text>
+<text font-family="Arial, sans-serif" font-size="13" font-weight="700" x="635" y="292" fill="#007B72" text-anchor="start">FK</text>
+<text font-family="Arial, sans-serif" font-size="17" font-weight="400" x="685" y="292" fill="#122B43" text-anchor="start">end_station_id?</text>
+<rect x="626" y="299" width="244" height="27" fill="#F1F6F8" stroke="none"/>
+<text font-family="Arial, sans-serif" font-size="13" font-weight="700" x="635" y="319" fill="#007B72" text-anchor="start"></text>
+<text font-family="Arial, sans-serif" font-size="17" font-weight="400" x="685" y="319" fill="#122B43" text-anchor="start">started_at</text>
+<text font-family="Arial, sans-serif" font-size="13" font-weight="700" x="635" y="346" fill="#007B72" text-anchor="start"></text>
+<text font-family="Arial, sans-serif" font-size="17" font-weight="400" x="685" y="346" fill="#122B43" text-anchor="start">ended_at?</text>
+<rect x="626" y="353" width="244" height="27" fill="#F1F6F8" stroke="none"/>
+<text font-family="Arial, sans-serif" font-size="13" font-weight="700" x="635" y="373" fill="#007B72" text-anchor="start"></text>
+<text font-family="Arial, sans-serif" font-size="17" font-weight="400" x="685" y="373" fill="#122B43" text-anchor="start">fare?</text>
+<rect x="934" y="65" width="246" height="187" fill="#FFFFFF" stroke="#CBDCE3"/>
+<rect x="934" y="65" width="246" height="40" fill="#122B43" stroke="none"/>
+<text font-family="Arial, sans-serif" font-size="20" font-weight="700" x="947" y="92" fill="#FFFFFF" text-anchor="start">payments</text>
+<text font-family="Arial, sans-serif" font-size="13" font-weight="700" x="944" y="130" fill="#007B72" text-anchor="start">PK/F</text>
+<text font-family="Arial, sans-serif" font-size="17" font-weight="400" x="994" y="130" fill="#122B43" text-anchor="start">trip_id</text>
+<rect x="935" y="137" width="244" height="27" fill="#F1F6F8" stroke="none"/>
+<text font-family="Arial, sans-serif" font-size="13" font-weight="700" x="944" y="157" fill="#007B72" text-anchor="start">PK</text>
+<text font-family="Arial, sans-serif" font-size="17" font-weight="400" x="994" y="157" fill="#122B43" text-anchor="start">attempt_no</text>
+<text font-family="Arial, sans-serif" font-size="13" font-weight="700" x="944" y="184" fill="#007B72" text-anchor="start"></text>
+<text font-family="Arial, sans-serif" font-size="17" font-weight="400" x="994" y="184" fill="#122B43" text-anchor="start">attempted_at</text>
+<rect x="935" y="191" width="244" height="27" fill="#F1F6F8" stroke="none"/>
+<text font-family="Arial, sans-serif" font-size="13" font-weight="700" x="944" y="211" fill="#007B72" text-anchor="start"></text>
+<text font-family="Arial, sans-serif" font-size="17" font-weight="400" x="994" y="211" fill="#122B43" text-anchor="start">status</text>
+<text font-family="Arial, sans-serif" font-size="13" font-weight="700" x="944" y="238" fill="#007B72" text-anchor="start"></text>
+<text font-family="Arial, sans-serif" font-size="17" font-weight="400" x="994" y="238" fill="#122B43" text-anchor="start">method</text>
+<rect x="934" y="277" width="246" height="187" fill="#FFFFFF" stroke="#CBDCE3"/>
+<rect x="934" y="277" width="246" height="40" fill="#122B43" stroke="none"/>
+<text font-family="Arial, sans-serif" font-size="20" font-weight="700" x="947" y="304" fill="#FFFFFF" text-anchor="start">tariffs</text>
+<text font-family="Arial, sans-serif" font-size="13" font-weight="700" x="944" y="342" fill="#007B72" text-anchor="start">PK</text>
+<text font-family="Arial, sans-serif" font-size="17" font-weight="400" x="994" y="342" fill="#122B43" text-anchor="start">tariff_id</text>
+<rect x="935" y="349" width="244" height="27" fill="#F1F6F8" stroke="none"/>
+<text font-family="Arial, sans-serif" font-size="13" font-weight="700" x="944" y="369" fill="#007B72" text-anchor="start">UQ</text>
+<text font-family="Arial, sans-serif" font-size="17" font-weight="400" x="994" y="369" fill="#122B43" text-anchor="start">name</text>
+<text font-family="Arial, sans-serif" font-size="13" font-weight="700" x="944" y="396" fill="#007B72" text-anchor="start"></text>
+<text font-family="Arial, sans-serif" font-size="17" font-weight="400" x="994" y="396" fill="#122B43" text-anchor="start">unlock_fee</text>
+<rect x="935" y="403" width="244" height="27" fill="#F1F6F8" stroke="none"/>
+<text font-family="Arial, sans-serif" font-size="13" font-weight="700" x="944" y="423" fill="#007B72" text-anchor="start"></text>
+<text font-family="Arial, sans-serif" font-size="17" font-weight="400" x="994" y="423" fill="#122B43" text-anchor="start">per_minute</text>
+<text font-family="Arial, sans-serif" font-size="13" font-weight="700" x="944" y="450" fill="#007B72" text-anchor="start"></text>
+<text font-family="Arial, sans-serif" font-size="17" font-weight="400" x="994" y="450" fill="#122B43" text-anchor="start">peak_factor</text>
+<rect x="934" y="490" width="246" height="133" fill="#FFFFFF" stroke="#CBDCE3"/>
+<rect x="934" y="490" width="246" height="40" fill="#122B43" stroke="none"/>
+<text font-family="Arial, sans-serif" font-size="20" font-weight="700" x="947" y="517" fill="#FFFFFF" text-anchor="start">promocodes</text>
+<text font-family="Arial, sans-serif" font-size="13" font-weight="700" x="944" y="555" fill="#007B72" text-anchor="start">PK</text>
+<text font-family="Arial, sans-serif" font-size="17" font-weight="400" x="994" y="555" fill="#122B43" text-anchor="start">code</text>
+<rect x="935" y="562" width="244" height="27" fill="#F1F6F8" stroke="none"/>
+<text font-family="Arial, sans-serif" font-size="13" font-weight="700" x="944" y="582" fill="#007B72" text-anchor="start"></text>
+<text font-family="Arial, sans-serif" font-size="17" font-weight="400" x="994" y="582" fill="#122B43" text-anchor="start">validity</text>
+<text font-family="Arial, sans-serif" font-size="13" font-weight="700" x="944" y="609" fill="#007B72" text-anchor="start"></text>
+<text font-family="Arial, sans-serif" font-size="17" font-weight="400" x="994" y="609" fill="#122B43" text-anchor="start">discount_pct</text>
+<rect x="20" y="304" width="246" height="133" fill="#FFFFFF" stroke="#CBDCE3"/>
+<rect x="20" y="304" width="246" height="40" fill="#122B43" stroke="none"/>
+<text font-family="Arial, sans-serif" font-size="20" font-weight="700" x="33" y="331" fill="#FFFFFF" text-anchor="start">bicycle_models</text>
+<text font-family="Arial, sans-serif" font-size="13" font-weight="700" x="30" y="369" fill="#007B72" text-anchor="start">PK</text>
+<text font-family="Arial, sans-serif" font-size="17" font-weight="400" x="80" y="369" fill="#122B43" text-anchor="start">model_id</text>
+<rect x="21" y="376" width="244" height="27" fill="#F1F6F8" stroke="none"/>
+<text font-family="Arial, sans-serif" font-size="13" font-weight="700" x="30" y="396" fill="#007B72" text-anchor="start">UQ</text>
+<text font-family="Arial, sans-serif" font-size="17" font-weight="400" x="80" y="396" fill="#122B43" text-anchor="start">name</text>
+<text font-family="Arial, sans-serif" font-size="13" font-weight="700" x="30" y="423" fill="#007B72" text-anchor="start"></text>
+<text font-family="Arial, sans-serif" font-size="17" font-weight="400" x="80" y="423" fill="#122B43" text-anchor="start">kind</text>
+<rect x="320" y="304" width="246" height="187" fill="#FFFFFF" stroke="#CBDCE3"/>
+<rect x="320" y="304" width="246" height="40" fill="#122B43" stroke="none"/>
+<text font-family="Arial, sans-serif" font-size="20" font-weight="700" x="333" y="331" fill="#FFFFFF" text-anchor="start">bicycles</text>
+<text font-family="Arial, sans-serif" font-size="13" font-weight="700" x="330" y="369" fill="#007B72" text-anchor="start">PK</text>
+<text font-family="Arial, sans-serif" font-size="17" font-weight="400" x="380" y="369" fill="#122B43" text-anchor="start">bicycle_id</text>
+<rect x="321" y="376" width="244" height="27" fill="#F1F6F8" stroke="none"/>
+<text font-family="Arial, sans-serif" font-size="13" font-weight="700" x="330" y="396" fill="#007B72" text-anchor="start">FK</text>
+<text font-family="Arial, sans-serif" font-size="17" font-weight="400" x="380" y="396" fill="#122B43" text-anchor="start">model_id</text>
+<text font-family="Arial, sans-serif" font-size="13" font-weight="700" x="330" y="423" fill="#007B72" text-anchor="start">UQ</text>
+<text font-family="Arial, sans-serif" font-size="17" font-weight="400" x="380" y="423" fill="#122B43" text-anchor="start">serial_no</text>
+<rect x="321" y="430" width="244" height="27" fill="#F1F6F8" stroke="none"/>
+<text font-family="Arial, sans-serif" font-size="13" font-weight="700" x="330" y="450" fill="#007B72" text-anchor="start"></text>
+<text font-family="Arial, sans-serif" font-size="17" font-weight="400" x="380" y="450" fill="#122B43" text-anchor="start">purchase_cost</text>
+<text font-family="Arial, sans-serif" font-size="13" font-weight="700" x="330" y="477" fill="#007B72" text-anchor="start">FK</text>
+<text font-family="Arial, sans-serif" font-size="17" font-weight="400" x="380" y="477" fill="#122B43" text-anchor="start">station_id?</text>
+<rect x="20" y="553" width="246" height="133" fill="#FFFFFF" stroke="#CBDCE3"/>
+<rect x="20" y="553" width="246" height="40" fill="#122B43" stroke="none"/>
+<text font-family="Arial, sans-serif" font-size="20" font-weight="700" x="33" y="580" fill="#FFFFFF" text-anchor="start">employees</text>
+<text font-family="Arial, sans-serif" font-size="13" font-weight="700" x="30" y="618" fill="#007B72" text-anchor="start">PK</text>
+<text font-family="Arial, sans-serif" font-size="17" font-weight="400" x="80" y="618" fill="#122B43" text-anchor="start">employee_id</text>
+<rect x="21" y="625" width="244" height="27" fill="#F1F6F8" stroke="none"/>
+<text font-family="Arial, sans-serif" font-size="13" font-weight="700" x="30" y="645" fill="#007B72" text-anchor="start"></text>
+<text font-family="Arial, sans-serif" font-size="17" font-weight="400" x="80" y="645" fill="#122B43" text-anchor="start">full_name</text>
+<text font-family="Arial, sans-serif" font-size="13" font-weight="700" x="30" y="672" fill="#007B72" text-anchor="start">UQ</text>
+<text font-family="Arial, sans-serif" font-size="17" font-weight="400" x="80" y="672" fill="#122B43" text-anchor="start">payroll_no</text>
+<rect x="320" y="530" width="246" height="214" fill="#FFFFFF" stroke="#CBDCE3"/>
+<rect x="320" y="530" width="246" height="40" fill="#122B43" stroke="none"/>
+<text font-family="Arial, sans-serif" font-size="20" font-weight="700" x="333" y="557" fill="#FFFFFF" text-anchor="start">maintenance</text>
+<text font-family="Arial, sans-serif" font-size="13" font-weight="700" x="330" y="595" fill="#007B72" text-anchor="start">PK</text>
+<text font-family="Arial, sans-serif" font-size="17" font-weight="400" x="380" y="595" fill="#122B43" text-anchor="start">service_id</text>
+<rect x="321" y="602" width="244" height="27" fill="#F1F6F8" stroke="none"/>
+<text font-family="Arial, sans-serif" font-size="13" font-weight="700" x="330" y="622" fill="#007B72" text-anchor="start">FK</text>
+<text font-family="Arial, sans-serif" font-size="17" font-weight="400" x="380" y="622" fill="#122B43" text-anchor="start">bicycle_id</text>
+<text font-family="Arial, sans-serif" font-size="13" font-weight="700" x="330" y="649" fill="#007B72" text-anchor="start">FK</text>
+<text font-family="Arial, sans-serif" font-size="17" font-weight="400" x="380" y="649" fill="#122B43" text-anchor="start">employee_id</text>
+<rect x="321" y="656" width="244" height="27" fill="#F1F6F8" stroke="none"/>
+<text font-family="Arial, sans-serif" font-size="13" font-weight="700" x="330" y="676" fill="#007B72" text-anchor="start"></text>
+<text font-family="Arial, sans-serif" font-size="17" font-weight="400" x="380" y="676" fill="#122B43" text-anchor="start">serviced_at</text>
+<text font-family="Arial, sans-serif" font-size="13" font-weight="700" x="330" y="703" fill="#007B72" text-anchor="start"></text>
+<text font-family="Arial, sans-serif" font-size="17" font-weight="400" x="380" y="703" fill="#122B43" text-anchor="start">description</text>
+<rect x="321" y="710" width="244" height="27" fill="#F1F6F8" stroke="none"/>
+<text font-family="Arial, sans-serif" font-size="13" font-weight="700" x="330" y="730" fill="#007B72" text-anchor="start"></text>
+<text font-family="Arial, sans-serif" font-size="17" font-weight="400" x="380" y="730" fill="#122B43" text-anchor="start">cost</text>
+<rect x="625" y="553" width="246" height="160" fill="#FFFFFF" stroke="#CBDCE3"/>
+<rect x="625" y="553" width="246" height="40" fill="#122B43" stroke="none"/>
+<text font-family="Arial, sans-serif" font-size="20" font-weight="700" x="638" y="580" fill="#FFFFFF" text-anchor="start">stations</text>
+<text font-family="Arial, sans-serif" font-size="13" font-weight="700" x="635" y="618" fill="#007B72" text-anchor="start">PK</text>
+<text font-family="Arial, sans-serif" font-size="17" font-weight="400" x="685" y="618" fill="#122B43" text-anchor="start">station_id</text>
+<rect x="626" y="625" width="244" height="27" fill="#F1F6F8" stroke="none"/>
+<text font-family="Arial, sans-serif" font-size="13" font-weight="700" x="635" y="645" fill="#007B72" text-anchor="start">FK</text>
+<text font-family="Arial, sans-serif" font-size="17" font-weight="400" x="685" y="645" fill="#122B43" text-anchor="start">district_id</text>
+<text font-family="Arial, sans-serif" font-size="13" font-weight="700" x="635" y="672" fill="#007B72" text-anchor="start">UQ</text>
+<text font-family="Arial, sans-serif" font-size="17" font-weight="400" x="685" y="672" fill="#122B43" text-anchor="start">name</text>
+<rect x="626" y="679" width="244" height="27" fill="#F1F6F8" stroke="none"/>
+<text font-family="Arial, sans-serif" font-size="13" font-weight="700" x="635" y="699" fill="#007B72" text-anchor="start"></text>
+<text font-family="Arial, sans-serif" font-size="17" font-weight="400" x="685" y="699" fill="#122B43" text-anchor="start">capacity</text>
+<rect x="934" y="650" width="246" height="106" fill="#FFFFFF" stroke="#CBDCE3"/>
+<rect x="934" y="650" width="246" height="40" fill="#122B43" stroke="none"/>
+<text font-family="Arial, sans-serif" font-size="20" font-weight="700" x="947" y="677" fill="#FFFFFF" text-anchor="start">districts</text>
+<text font-family="Arial, sans-serif" font-size="13" font-weight="700" x="944" y="715" fill="#007B72" text-anchor="start">PK</text>
+<text font-family="Arial, sans-serif" font-size="17" font-weight="400" x="994" y="715" fill="#122B43" text-anchor="start">district_id</text>
+<rect x="935" y="722" width="244" height="27" fill="#F1F6F8" stroke="none"/>
+<text font-family="Arial, sans-serif" font-size="13" font-weight="700" x="944" y="742" fill="#007B72" text-anchor="start">UQ</text>
+<text font-family="Arial, sans-serif" font-size="17" font-weight="400" x="994" y="742" fill="#122B43" text-anchor="start">name</text>
+<polyline fill="none" stroke="#007B72" stroke-width="2.4" points="266,153 290,153 290,128 320,128"/>
+<polyline fill="none" stroke="#007B72" stroke-width="2.4" points="310.0,123.0 320,128 310.0,133.0"/>
+<polyline fill="none" stroke="#007B72" stroke-width="2.4" points="625,153 607,153 607,128 566,128"/>
+<polyline fill="none" stroke="#007B72" stroke-width="2.4" points="576.0,133.0 566,128 576.0,123.0"/>
+<polyline fill="none" stroke="#007B72" stroke-width="2.4" points="934,126 871,126"/>
+<polyline fill="none" stroke="#007B72" stroke-width="2.4" points="881.0,131.0 871,126 881.0,121.0"/>
+<polyline fill="none" stroke="#007B72" stroke-width="2.4" points="625,178 592,178 592,368 566,368"/>
+<polyline fill="none" stroke="#007B72" stroke-width="2.4" points="576.0,373.0 566,368 576.0,363.0"/>
+<polyline fill="none" stroke="#007B72" stroke-width="2.4" points="871,205 913,205 913,340 934,340"/>
+<polyline fill="none" stroke="#007B72" stroke-width="2.4" points="924.0,335.0 934,340 924.0,345.0"/>
+<polyline fill="none" stroke="#007B72" stroke-width="2.4" points="871,232 891,232 891,547 934,547"/>
+<polyline fill="none" stroke="#007B72" stroke-width="2.4" points="924.0,542.0 934,547 924.0,552.0"/>
+<polyline fill="none" stroke="#007B72" stroke-width="2.4" points="320,392 266,392"/>
+<polyline fill="none" stroke="#007B72" stroke-width="2.4" points="276.0,397.0 266,392 276.0,387.0"/>
+<polyline fill="none" stroke="#007B72" stroke-width="2.4" points="566,474 592,474 592,615 625,615"/>
+<polyline fill="none" stroke="#007B72" stroke-width="2.4" points="615.0,610.0 625,615 615.0,620.0"/>
+<polyline fill="none" stroke="#007B72" stroke-width="2.4" points="421,530 421,491"/>
+<polyline fill="none" stroke="#007B72" stroke-width="2.4" points="416.0,501.0 421,491 426.0,501.0"/>
+<polyline fill="none" stroke="#007B72" stroke-width="2.4" points="320,646 266,646"/>
+<polyline fill="none" stroke="#007B72" stroke-width="2.4" points="276.0,651.0 266,646 276.0,641.0"/>
+<polyline fill="none" stroke="#007B72" stroke-width="2.4" points="871,642 905,642 905,709 934,709"/>
+<polyline fill="none" stroke="#007B72" stroke-width="2.4" points="924.0,704.0 934,709 924.0,714.0"/>
+<polyline fill="none" stroke="#007B72" stroke-width="2.4" points="690,387 690,553"/>
+<polyline fill="none" stroke="#007B72" stroke-width="2.4" points="695.0,543.0 690,553 685.0,543.0"/>
+<rect x="650" y="453" width="80" height="30" fill="#FAFCFD" stroke="none"/>
+<text font-family="Arial, sans-serif" font-size="16" font-weight="700" x="690" y="474" fill="#007B72" text-anchor="middle">Старт</text>
+<polyline fill="none" stroke="#B74B22" stroke-width="2.4" points="807,387 807,553"/>
+<polyline fill="none" stroke="#B74B22" stroke-width="2.4" points="812.0,543.0 807,553 802.0,543.0"/>
+<rect x="767" y="453" width="80" height="30" fill="#FAFCFD" stroke="none"/>
+<text font-family="Arial, sans-serif" font-size="16" font-weight="700" x="807" y="474" fill="#B74B22" text-anchor="middle">Финиш</text>
+<text font-family="Arial, sans-serif" font-size="16" font-weight="400" x="22" y="784" fill="#466077" text-anchor="start">PK   первичный ключ      FK   внешний ключ      PK/F   часть PK и FK      UQ   уникальность      ?   допускается NULL</text>
+</svg>
